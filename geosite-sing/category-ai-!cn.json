@@ -242,7 +242,8 @@
         "syntx.ai",
         "talkai.info",
         "tapnow.ai",
-        "tripo3d.ai"
+        "tripo3d.ai",
+        "undetectable.ai"
       ],
       "domain_regex": [
         "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
