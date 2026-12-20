@@ -298,6 +298,9 @@ DOMAIN-SUFFIX,qwenlm.ai
 # Tabbit
 DOMAIN-SUFFIX,tabbit.ai
 
+# Kling
+DOMAIN-SUFFIX,kling.ai
+
 # Lovable
 DOMAIN-SUFFIX,lovable.app
 DOMAIN-SUFFIX,lovable.dev
@@ -1765,7 +1768,7 @@ DOMAIN-SUFFIX,volvotruckrental.be
 DOMAIN-SUFFIX,udtrucksmeena.com
 
 
-# Bank & Finance
+# Bank & Finance & Payment
 # DO NOT include:category-bank-cn
 # Iranian bank websites
 
@@ -2528,45 +2531,6 @@ DOMAIN-SUFFIX,lbctrl.com
 DOMAIN-SUFFIX,lbkrs.com
 DOMAIN-SUFFIX,wbrks.com
 
-DOMAIN-SUFFIX,n26.com
-DOMAIN-SUFFIX,number26.de
-DOMAIN-SUFFIX,tech26.de
-
-# 嘉信理财
-DOMAIN-SUFFIX,aboutschwab.com
-DOMAIN-SUFFIX,schwab.co.uk
-DOMAIN-SUFFIX,schwab.com
-DOMAIN-SUFFIX,schwab.com.hk
-DOMAIN-SUFFIX,schwab.com.sg
-DOMAIN-SUFFIX,schwabassetmanagement.com
-DOMAIN-SUFFIX,schwabcdn.com
-DOMAIN-SUFFIX,schwabplan.com
-DOMAIN-SUFFIX,thinkorswim.com
-
-DOMAIN-SUFFIX,sc.com
-DOMAIN-SUFFIX,standardchartered.com
-DOMAIN,standchartbank.sc.omtrdc.net
-DOMAIN,standchartbank.tt.omtrdc.net
-
-DOMAIN-SUFFIX,link.com
-DOMAIN-SUFFIX,stripe-terminal-local-reader.net
-DOMAIN-SUFFIX,stripe.com
-DOMAIN-SUFFIX,stripe.dev
-DOMAIN-SUFFIX,stripe.events
-DOMAIN-SUFFIX,stripe.global
-DOMAIN-SUFFIX,stripe.network
-DOMAIN-SUFFIX,stripecdn.com
-
-DOMAIN-SUFFIX,transferwise.com
-DOMAIN-SUFFIX,wise.com
-
-
-DOMAIN-SUFFIX,firstrade.com
-DOMAIN-SUFFIX,fxcorporate.com
-DOMAIN-SUFFIX,jivara.global
-DOMAIN-SUFFIX,mql5.com
-DOMAIN-SUFFIX,tradingview.com
-
 DOMAIN-SUFFIX,mastercard.ae
 DOMAIN-SUFFIX,mastercard.at
 DOMAIN-SUFFIX,mastercard.az
@@ -2769,6 +2733,10 @@ DOMAIN-SUFFIX,travelexmoneycard.com
 # World Currency Card
 DOMAIN-SUFFIX,bidvestbank.co.za
 DOMAIN-SUFFIX,worldcurrencycard.co.za
+
+DOMAIN-SUFFIX,n26.com
+DOMAIN-SUFFIX,number26.de
+DOMAIN-SUFFIX,tech26.de
 
 DOMAIN-SUFFIX,account-paypal.info
 DOMAIN-SUFFIX,account-paypal.net
@@ -3031,6 +2999,17 @@ DOMAIN-SUFFIX,xoomcom.com
 
 DOMAIN,venmo.s3.amazonaws.com
 
+# 嘉信理财
+DOMAIN-SUFFIX,aboutschwab.com
+DOMAIN-SUFFIX,schwab.co.uk
+DOMAIN-SUFFIX,schwab.com
+DOMAIN-SUFFIX,schwab.com.hk
+DOMAIN-SUFFIX,schwab.com.sg
+DOMAIN-SUFFIX,schwabassetmanagement.com
+DOMAIN-SUFFIX,schwabcdn.com
+DOMAIN-SUFFIX,schwabplan.com
+DOMAIN-SUFFIX,thinkorswim.com
+
 # All .softbank domains
 DOMAIN-SUFFIX,softbank
 
@@ -3053,6 +3032,20 @@ DOMAIN-SUFFIX,softbanktelecom.com
 DOMAIN-SUFFIX,softbankusa.net
 DOMAIN-SUFFIX,softbankventuresasia.com
 DOMAIN-SUFFIX,softbankworld.com
+
+DOMAIN-SUFFIX,sc.com
+DOMAIN-SUFFIX,standardchartered.com
+DOMAIN,standchartbank.sc.omtrdc.net
+DOMAIN,standchartbank.tt.omtrdc.net
+
+DOMAIN-SUFFIX,link.com
+DOMAIN-SUFFIX,stripe-terminal-local-reader.net
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,stripe.dev
+DOMAIN-SUFFIX,stripe.events
+DOMAIN-SUFFIX,stripe.global
+DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,stripecdn.com
 
 DOMAIN-SUFFIX,visa.be
 DOMAIN-SUFFIX,visa.ca
@@ -3221,8 +3214,17 @@ DOMAIN-SUFFIX,visasavingsedge.ca
 DOMAIN-SUFFIX,visasignature.co.kr
 DOMAIN-SUFFIX,visb.org
 
-## アプリペイ
+DOMAIN-SUFFIX,transferwise.com
+DOMAIN-SUFFIX,wise.com
+
+
 DOMAIN-SUFFIX,app-pay.jp
+DOMAIN-SUFFIX,firstrade.com
+DOMAIN-SUFFIX,fxcorporate.com
+DOMAIN-SUFFIX,jivara.global
+DOMAIN-SUFFIX,mql5.com
+DOMAIN-SUFFIX,tradingview.com
+
 
 # CDN companies & Services
 DOMAIN-SUFFIX,accdn.com.cn
@@ -29264,6 +29266,16 @@ DOMAIN-SUFFIX,whynotbi.com
 
 
 DOMAIN-SUFFIX,mindgeek.com
+
+# https://en.wikipedia.org/wiki/MrBeast
+DOMAIN-SUFFIX,beastgames.com
+DOMAIN-SUFFIX,beastphilanthropy.org
+DOMAIN-SUFFIX,feastables.com
+DOMAIN-SUFFIX,lunchly.com
+DOMAIN-SUFFIX,mrbeast.store
+DOMAIN-SUFFIX,mrbeastburger.com
+DOMAIN-SUFFIX,mrbeastjobs.com
+DOMAIN-SUFFIX,themostdangerousgames.com
 
 # source: https://crt.sh/?id=26260477772
 DOMAIN-SUFFIX,hellomoto.com
